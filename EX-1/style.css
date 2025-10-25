@@ -1,0 +1,35 @@
+body {
+    background: grey;
+    font-family: sans-serif;
+   
+}
+.div1{
+    margin: 20px;
+    border-radius: 10px;
+    background-color: white;
+    padding: 20px;
+    padding-top: 20px;
+    width: 40%;
+}
+.read1{
+    padding: 10px;
+    color: white;
+    background-color: rgb(8, 12, 244);
+    border-radius: 30px;
+    display: inline;
+}
+.read2{
+    padding: 10px;
+    color: white;
+    background-color: rgb(218, 229, 13);
+    border-radius: 30px;
+    display: inline;
+}
+.read3{
+    padding: 10px;
+    color: white;
+    background-color: rgb(97, 13, 87);
+    border-radius: 30px;
+    display: inline;
+}
+
